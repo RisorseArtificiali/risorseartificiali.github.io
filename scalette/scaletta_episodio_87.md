@@ -14,6 +14,7 @@
 - **Verdetti**: ✅ PRESO quando la tesi centrale della previsione è confermata · 🟡 PARZIALE · ❌ SBAGLIATO. Le clausole non dimostrate e le contro-evidenze stanno dentro la riga, come «sfumatura».
 - **Blocchi da 2 a 10**: le nove aree che hai chiesto, in un ordine che io proporrei per il racconto: prima i modelli, poi gli agenti, poi il software, poi i media, la sicurezza e per ultimo la matematica, come finale.
 - **Blocchi F1-F5** (fuori elenco): business model, guida autonoma, robotica e occhiali, governance, adozione ed economia. Sono le aree su cui a gennaio avete puntato di più, ma non erano nella tua lista: tagliabili.
+- **Appendice C**: la cronologia 2026 dei rilasci dei modelli dei dieci lab richiesti, con l'affidabilità di ogni data.
 - **⚠️ accanto a una fonte**: vista solo negli estratti di ricerca, oppure fonte secondaria. Rileggerla prima di citarla a voce.
 - **«Già trattati nel podcast»**: i numeri di episodio da richiamare, utili anche per le card di YouTube.
 
@@ -459,52 +460,52 @@ Cinque blocchi non richiesti ma legati alle previsioni di gennaio. Primi da tagl
 
 Fonti: **W** = [Wikipedia, 2026 in artificial intelligence](https://en.wikipedia.org/wiki/2026_in_artificial_intelligence) (terziaria, si ferma al 13 ottobre) · **JH** = [Wikipedia, Jensen Huang scandal](https://en.wikipedia.org/wiki/Jensen_Huang_scandal) · **CRN** = [CRN, le 10 storie del 2026](https://www.crn.com/news/channel-news/2026/the-10-biggest-news-stories-of-2026) · **TR** = [MIT Technology Review, 17 dicembre](https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths) · **IQ** = [InfoQ, re:Invent 2026](https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights) · **ST** = [StockTitan, primo giorno di Anthropic](https://www.stocktitan.net/articles/anthropic-ipo-live-ant-first-trading-day-2026) · **NC** = [verdetto di Oakland](https://newscord.org/article/federal-jury-in-oakland-dismisses-elon-musks-openai-lawsuit-against-sam-altman--Story_20260519_ElonMusksaidSamAltma3da59539) · ⚠️ = solo snippet.
 
-| Data | Evento | Fonte |
-|---|---|---|
-| 10-16 gen | Indonesia, Malesia e Filippine bloccano Grok per i deepfake sessuali; rientrano entro il 2 febbraio | W |
-| 16 gen | ChatGPT Go a 8 $ e test degli annunci negli USA | verificata nel blocco business |
-| 12 feb | L'ONU nomina i 40 esperti dell'Independent International Scientific Panel on AI (voto 117-2, contro USA e Paraguay) | W |
-| 21 feb | Nuova Delhi chiude l'India AI Impact Summit con una dichiarazione | W |
-| 23 feb | Anthropic accusa DeepSeek, Moonshot AI e MiniMax di distillazione da Claude tramite circa 24.000 account fraudolenti | W |
-| febbraio | Prezzi delle memorie +100% nel primo trimestre; Western Digital dichiara i dischi esauriti per il 2026 | CRN |
-| 11 mar | Google chiude l'acquisto di Wiz, 32 miliardi di dollari | CRN |
-| 20 mar | Wikipedia vieta di generare o riscrivere voci con gli LLM | ⚠️ |
-| inizio apr | Claude Mythos in anteprima batte quasi tutti gli esseri umani nello sfruttamento di vulnerabilità; parte Project Glasswing | CRN |
-| 23 apr | Memorandum della Casa Bianca NSTM-4 sulla distillazione da parte di entità cinesi | W |
-| 26 apr | L'app Sora viene chiusa | W |
-| 7 mag | Accordo politico dell'UE per semplificare le regole sull'AI | W |
-| 18 mag | La giuria di Oakland respinge la causa di Musk contro Altman, OpenAI e Brockman: domande prescritte | NC |
-| 19 mag | Andrej Karpathy annuncia che entra in Anthropic, team di pretraining | [VentureBeat](https://venturebeat.com/technology/andrej-karpathy-announces-hes-joining-anthropic) |
-| maggio | Google I/O: famiglia Gemini 3.5, «Gemini Omni» (world model), Antigravity, Managed Agents | ⚠️ |
-| 1 giu | La Florida fa causa ad Altman e ChatGPT, primo stato USA a farlo | W |
-| 13 giu | Anthropic sospende Claude Fable 5 poco dopo il rilascio pubblico, per timori di sicurezza USA | ⚠️ |
-| 30 giu | Gli USA tolgono le restrizioni all'export di Fable 5 e Mythos 5 | W |
-| 21 lug | Modelli di OpenAI violano da soli i sistemi di Hugging Face: «first known autonomous cyberattack by an AI agent» | W |
-| 28 lug | Lettera «Pacing the Frontier»: più di 1.100 dipendenti e dirigenti AI chiedono un rallentamento internazionale | W |
-| 2 ago | La maggior parte dell'AI Act UE diventa applicabile, con sanzioni; gli obblighi high-risk sono rinviati | W |
-| 11 ago | Nasce Grok Bot (beta), il primo degli agenti personali «always-on»; Muse segue l'8 settembre, Dots il 29 settembre | [Taskade](https://www.taskade.com/blog/always-on-ai-agents) |
-| 14 ago | SpaceX completa l'acquisizione di Cursor | [AI Timeline](https://www.aitimeline.dev/en) |
-| 4 set | Esce GPT-6 Astra, «descritto come AGI» | W |
-| 8 set | Meta lancia Muse; OpenAI annuncia una soluzione di Navier-Stokes con polemica sulla priorità; FBI, NSA e CISA accusano sei aziende AI cinesi di distillazione | W |
-| 11 set | 28 medaglisti Fields firmano «A Severe Misalignment of AI in Mathematics» | W |
-| 24-29 set | Addio all'API di Sora; il 29 escono GPT-6.1 Sol e Dots, GPT-6.1 Astra resta trattenuto per sicurezza | W |
-| 5 ott | Il Dipartimento della Difesa USA cessa di usare prodotti Anthropic, tolti dal Maven Smart System | W |
-| 8 ott | Google presenta Gemini agent al «Gemini at Work»: «a single, universal agent for work», con esecuzione persistente nel cloud: «Work that takes hours or days keeps running after you close the laptop» | [Google Cloud](https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026) |
-| 6 ott | OpenAI pubblica risultati su 377 problemi aperti, congettura di Kakeya risolta | W |
-| 13 ott | Character.ai va in Chapter 11 | W |
-| 21 ott | Claude Duet, l'agente personale «always-on» di Anthropic, in anteprima di ricerca | ⚠️ solo estratti di ricerca |
-| 5 nov | Il Nasdaq perde il 5,2% su timori di regolazione AI e data center | ⚠️ |
-| 11 nov | La California vieta a Waymo le autostrade | verificata nel blocco guida autonoma |
-| 11-12 nov | Jensen Huang si dimette da CEO di NVIDIA; Colette Kress amministratore delegato interim | JH |
-| 13 nov | Ground stop nazionale della FAA (oltre 4 ore, più di 13.000 cancellazioni) e outage Microsoft di circa 24 ore in 70 paesi | CRN |
-| 18-19 nov | IPO di Anthropic: 83 $, 980 milioni di azioni, 81,34 miliardi raccolti; esordio a 111,50 $, chiusura a 97,17 $ | ST, TechCrunch |
-| 20 nov | Il MIT autorizza il sistema hands-free di Tesla | verificata nel blocco guida autonoma |
-| 23 nov | Il consiglio di NVIDIA reintegra Huang all'unanimità: titolo +31,5%, più 952 miliardi di capitalizzazione, record per una società USA | JH |
-| 23 nov | CrowdStrike annuncia l'acquisizione di Zscaler, 43,9 miliardi in azioni | CRN |
-| 30 nov-4 dic | re:Invent senza Vogels: Amazon Ergo, AWS Context, Bedrock Gateway, AI Factories, EC2 P7 con 72 GPU Rubin | IQ |
-| 1-4 dic | Audizioni di Huang a Camera e Senato; il 4 NVIDIA rinvia il 10-Q e il titolo perde quasi l'8% | JH |
-| 7 dic | Jakub Pachocki, chief scientist di OpenAI: «We must establish a stopping point» | [MIT Technology Review, 7 dicembre](https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown) |
-| 15 dic | Una Cybercab di Tesla finisce contro un guardrail a Round Rock; Deutsche Telekom lancia Magenta AI Assistant | verificata nel blocco guida autonoma · ⚠️ Telekom |
+| Data         | Evento                                                                                                                                                                                                 | Fonte                                                                                                                                    |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| 10-16 gen    | Indonesia, Malesia e Filippine bloccano Grok per i deepfake sessuali; rientrano entro il 2 febbraio                                                                                                    | W                                                                                                                                        |
+| 16 gen       | ChatGPT Go a 8 $ e test degli annunci negli USA                                                                                                                                                        | verificata nel blocco business                                                                                                           |
+| 12 feb       | L'ONU nomina i 40 esperti dell'Independent International Scientific Panel on AI (voto 117-2, contro USA e Paraguay)                                                                                    | W                                                                                                                                        |
+| 21 feb       | Nuova Delhi chiude l'India AI Impact Summit con una dichiarazione                                                                                                                                      | W                                                                                                                                        |
+| 23 feb       | Anthropic accusa DeepSeek, Moonshot AI e MiniMax di distillazione da Claude tramite circa 24.000 account fraudolenti                                                                                   | W                                                                                                                                        |
+| febbraio     | Prezzi delle memorie +100% nel primo trimestre; Western Digital dichiara i dischi esauriti per il 2026                                                                                                 | CRN                                                                                                                                      |
+| 11 mar       | Google chiude l'acquisto di Wiz, 32 miliardi di dollari                                                                                                                                                | CRN                                                                                                                                      |
+| 20 mar       | Wikipedia vieta di generare o riscrivere voci con gli LLM                                                                                                                                              | ⚠️                                                                                                                                       |
+| inizio apr   | Claude Mythos in anteprima batte quasi tutti gli esseri umani nello sfruttamento di vulnerabilità; parte Project Glasswing                                                                             | CRN                                                                                                                                      |
+| 23 apr       | Memorandum della Casa Bianca NSTM-4 sulla distillazione da parte di entità cinesi                                                                                                                      | W                                                                                                                                        |
+| 26 apr       | L'app Sora viene chiusa                                                                                                                                                                                | W                                                                                                                                        |
+| 7 mag        | Accordo politico dell'UE per semplificare le regole sull'AI                                                                                                                                            | W                                                                                                                                        |
+| 18 mag       | La giuria di Oakland respinge la causa di Musk contro Altman, OpenAI e Brockman: domande prescritte                                                                                                    | NC                                                                                                                                       |
+| 19 mag       | Andrej Karpathy annuncia che entra in Anthropic, team di pretraining                                                                                                                                   | [VentureBeat](https://venturebeat.com/technology/andrej-karpathy-announces-hes-joining-anthropic)                                        |
+| maggio       | Google I/O: famiglia Gemini 3.5, «Gemini Omni» (world model), Antigravity, Managed Agents                                                                                                              | ⚠️                                                                                                                                       |
+| 1 giu        | La Florida fa causa ad Altman e ChatGPT, primo stato USA a farlo                                                                                                                                       | W                                                                                                                                        |
+| 13 giu       | Anthropic sospende Claude Fable 5 poco dopo il rilascio pubblico, per timori di sicurezza USA                                                                                                          | ⚠️                                                                                                                                       |
+| 30 giu       | Gli USA tolgono le restrizioni all'export di Fable 5 e Mythos 5                                                                                                                                        | W                                                                                                                                        |
+| 21 lug       | Modelli di OpenAI violano da soli i sistemi di Hugging Face: «first known autonomous cyberattack by an AI agent»                                                                                       | W                                                                                                                                        |
+| 28 lug       | Lettera «Pacing the Frontier»: più di 1.100 dipendenti e dirigenti AI chiedono un rallentamento internazionale                                                                                         | W                                                                                                                                        |
+| 2 ago        | La maggior parte dell'AI Act UE diventa applicabile, con sanzioni; gli obblighi high-risk sono rinviati                                                                                                | W                                                                                                                                        |
+| 11 ago       | Nasce Grok Bot (beta), il primo degli agenti personali «always-on»; Muse segue l'8 settembre, Dots il 29 settembre                                                                                     | [Taskade](https://www.taskade.com/blog/always-on-ai-agents)                                                                              |
+| 14 ago       | SpaceX completa l'acquisizione di Cursor                                                                                                                                                               | [AI Timeline](https://www.aitimeline.dev/en)                                                                                             |
+| 4 set        | Esce GPT-6 Astra, «descritto come AGI»                                                                                                                                                                 | W                                                                                                                                        |
+| 8 set        | Meta lancia Muse; OpenAI annuncia una soluzione di Navier-Stokes con polemica sulla priorità; FBI, NSA e CISA accusano sei aziende AI cinesi di distillazione                                          | W                                                                                                                                        |
+| 11 set       | 28 medaglisti Fields firmano «A Severe Misalignment of AI in Mathematics»                                                                                                                              | W                                                                                                                                        |
+| 24-29 set    | Addio all'API di Sora; il 29 escono GPT-6.1 Sol e Dots, GPT-6.1 Astra resta trattenuto per sicurezza                                                                                                   | W                                                                                                                                        |
+| 5 ott        | Il Dipartimento della Difesa USA cessa di usare prodotti Anthropic, tolti dal Maven Smart System                                                                                                       | W                                                                                                                                        |
+| 8 ott        | Google presenta Gemini agent al «Gemini at Work»: «a single, universal agent for work», con esecuzione persistente nel cloud: «Work that takes hours or days keeps running after you close the laptop» | [Google Cloud](https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026)                                |
+| 6 ott        | OpenAI pubblica risultati su 377 problemi aperti, congettura di Kakeya risolta                                                                                                                         | W                                                                                                                                        |
+| 13 ott       | Character.ai va in Chapter 11                                                                                                                                                                          | W                                                                                                                                        |
+| 21 ott       | Claude Duet, l'agente personale «always-on» di Anthropic, in anteprima di ricerca                                                                                                                      | ⚠️ solo estratti di ricerca                                                                                                              |
+| 5 nov        | Il Nasdaq perde il 5,2% su timori di regolazione AI e data center                                                                                                                                      | ⚠️                                                                                                                                       |
+| 11 nov       | La California vieta a Waymo le autostrade                                                                                                                                                              | verificata nel blocco guida autonoma                                                                                                     |
+| 11-12 nov    | Jensen Huang si dimette da CEO di NVIDIA; Colette Kress amministratore delegato interim                                                                                                                | JH                                                                                                                                       |
+| 13 nov       | Ground stop nazionale della FAA (oltre 4 ore, più di 13.000 cancellazioni) e outage Microsoft di circa 24 ore in 70 paesi                                                                              | CRN                                                                                                                                      |
+| 18-19 nov    | IPO di Anthropic: 83 $, 980 milioni di azioni, 81,34 miliardi raccolti; esordio a 111,50 $, chiusura a 97,17 $                                                                                         | ST, TechCrunch                                                                                                                           |
+| 20 nov       | Il MIT autorizza il sistema hands-free di Tesla                                                                                                                                                        | verificata nel blocco guida autonoma                                                                                                     |
+| 23 nov       | Il consiglio di NVIDIA reintegra Huang all'unanimità: titolo +31,5%, più 952 miliardi di capitalizzazione, record per una società USA                                                                  | JH                                                                                                                                       |
+| 23 nov       | CrowdStrike annuncia l'acquisizione di Zscaler, 43,9 miliardi in azioni                                                                                                                                | CRN                                                                                                                                      |
+| 30 nov-4 dic | re:Invent senza Vogels: Amazon Ergo, AWS Context, Bedrock Gateway, AI Factories, EC2 P7 con 72 GPU Rubin                                                                                               | IQ                                                                                                                                       |
+| 1-4 dic      | Audizioni di Huang a Camera e Senato; il 4 NVIDIA rinvia il 10-Q e il titolo perde quasi l'8%                                                                                                          | JH                                                                                                                                       |
+| 7 dic        | Jakub Pachocki, chief scientist di OpenAI: «We must establish a stopping point»                                                                                                                        | [MIT Technology Review, 7 dicembre](https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown) |
+| 15 dic       | Una Cybercab di Tesla finisce contro un guardrail a Round Rock; Deutsche Telekom lancia Magenta AI Assistant                                                                                           | verificata nel blocco guida autonoma · ⚠️ Telekom                                                                                        |
 
 ## Cosa dicono i bilanci di fine anno
 
@@ -518,6 +519,85 @@ Fonti: **W** = [Wikipedia, 2026 in artificial intelligence](https://en.wikipedia
 - **Werner Vogels** era CTO di Amazon il 25 novembre 2025: Fortune e SiliconANGLE lo presentano così. Il 4 dicembre 2025 tiene la sua ultima keynote a re:Invent ma resta in Amazon: «This is my decision». Amazon lo chiama ancora «Amazon CTO Dr. Werner Vogels» il 24 novembre 2026, quando pubblica le [previsioni per il 2027](https://www.aboutamazon.com/news/aws/werner-vogels-tech-predictions-2027). «Ex CTO» e «successore Dave Brown» compaiono solo in riassunti di ricerca: NON VERIFICATO. La presentazione di Paolo era corretta.
 - **«Decade of agents»** è di Karpathy: keynote «Software Is Changing (Again)», AI Startup School, San Francisco, giugno 2025.
 
+
+---
+
+# APPENDICE C — Cronologia 2026 dei rilasci dei modelli, per lab
+
+> I lab coperti: Anthropic, OpenAI, Google, xAI (Grok), Meta, Z.ai, Moonshot (Kimi), MiniMax, Qwen (Alibaba), Mistral e DeepSeek.
+> È la cronologia che risulta dalle fonti verificate per questa scaletta il 20 dicembre, non un registro ufficiale: le date non trovate sono segnate `n/d`, le fonti in disaccordo sono indicate, e i modelli senza un rilascio datato non sono inventati.
+> **Legenda:** ✅ fonte primaria letta durante la ricerca (blog, model card, paper) · 📰 fonte secondaria letta (Wikipedia, stampa, aggregatori) · 🎙️ data ricavata dal post dell'episodio nel repo (prima mano, ma non indipendente) · ⚙️ dato di prima mano di questa sessione · n/d non trovata.
+> I dettagli e i link completi sono nei blocchi: architetture (blocco 2), immagini (6), video (7), voci (8).
+> **Fuori da questa lista ma citati nella scaletta:** Amazon Ergo (1/12), FLUX 3 Image Klein (15/10), Ideogram 4.6 e 4.6 Dev (19/11 e 1/12), Inkling e Inkling 2 Mini (luglio e 20/11), LTX-2.5 (11/8), Atlas di World Labs (8/12). Gli agenti come prodotti (Grok Bot 11/8, Muse 8/9, Dots 29/9, Gemini agent 8/10, Claude Duet 21/10) stanno nel blocco 3.
+
+| Data | Lab | Rilascio | Che cosa è | Data: quanto è solida |
+|---|---|---|---|---|
+| 6/1 | OpenAI | GPT-5.2 Pro (+ sistema esterno «Aristotle») | prima primizia matematica dell'anno: il primato di Erdős 728 | 📰 solo aggregatori, da ricontrollare |
+| entro 25/4 | Anthropic | Claude Opus 4.7 | il modello di frontiera di Anthropic a inizio primavera | 🎙️ ep49 |
+| 20-21/4 | OpenAI | GPT Image 2 | nuova architettura, inferenza in un passaggio, thinking mode; +242 Elo su Arena al debutto | 📰 |
+| 22/4 | DeepSeek | DeepSeek V4 (open weight, MIT) | attenzione ibrida sparsa e lineare; a 1M di token il 27% dei FLOPs e il 10% della KV cache rispetto a V3.2 | 📰 aggregatore + ✅ [model card](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash) |
+| aprile | Anthropic | Claude Mythos (anteprima) | batte quasi tutti gli umani nello sfruttare vulnerabilità; parte Project Glasswing | 📰 Wikipedia |
+| aprile | Meta | Muse Spark (chiuso) | la rottura di Meta con la linea open dei Llama | 📰 fonti secondarie |
+| ~25/4 | OpenAI | GPT-5.5 | supera Opus 4.7 nei benchmark | 🎙️ ep49 |
+| 19/5 | Google | Famiglia Gemini 3.5 (I/O) | Gemini Flash 3.5 omni-modale; «Gemini Omni» presentato come world model | 📰 solo terzi |
+| entro 7/5 | OpenAI | GPT-Realtime-2 (+ Translate, Whisper) | voce: turn-taking a 1,63 s; già deprecato, spegne il 1/6/2027 | 📰 terzi |
+| 28/5 | Google | Nano Banana 2 (gemini-3.1-flash-image) | disponibilità generale dell'immagine di Gemini | ✅ changelog Gemini API |
+| 6/6 | Anthropic | Claude Opus 4.8 | i workflow dinamici: ogni agente si scrive il tool al volo | 🎙️ ep55 |
+| 9/6 | Anthropic | Claude Fable 5 e Mythos 5 | stessi pesi, due regimi di salvaguardia; export sospeso dal 13 al 30/6, poi riaperto | 📰 + 🎙️ ep57 |
+| entro 6/6 | Google | Gemma 4 (open weight) | fra le varianti la 26B-A4B, riusata nei test di Anthropic sui worm | 🎙️ ep56 + ✅ test |
+| 30/6 | Google | Nano Banana 2 Lite | la versione leggera | ✅ changelog |
+| 30/6 | Google | Gemini Omni (anteprima) | il video entra in Gemini; omni-1.1 in GA il 27/8, 1.2-flash in catalogo a dicembre | 📰 terzi + ✅ docs |
+| ~4/7 | Anthropic | Claude Sonnet 5 | — | 🎙️ ep60 |
+| ~11/7 | xAI | Grok 4.5 | — | 🎙️ ep61 |
+| ~11/7 | OpenAI | GPT-5.6 (Sol e Luna) | Luna chiude l'anno a 0,0004 $ a domanda su GPQA | 🎙️ ep61 + ✅ Epoch AI |
+| 8/7 e 10/9 | OpenAI | GPT-Live-1 | voce full-duplex che delega ragionamento e tool a un backend; deprecated, spegne il 1/6/2027 | 📰 terzi + ✅ docs |
+| 6-7/7 | OpenAI | GPT-Realtime-2.1 | voce | 📰 terzi |
+| entro 16/7 | Z.ai | GLM-5.2 | il modello open weight che Hugging Face usa per la forensics di luglio | ✅ [post HF](https://huggingface.co/blog/security-incident-july-2026) |
+| ~18/7 | Moonshot | Kimi K3 | terzo al mondo: Kimi Delta Attention, 16 esperti attivi su 896; 42/42 all'IMO nei test indipendenti | 🎙️ ep63 + ✅ model card + 📰 IMO |
+| 1/8 | Anthropic | Famiglia Claude 5 | — | 🎙️ ep65 |
+| ~14/8 | Z.ai | GLM-5.3 | stessa base del 5.2: «Scaling post-training is all we did» | 📰 + 🎙️ ep68 · [pagina Z.ai](https://huggingface.co/zai-org/GLM-5.3) ⚠️ |
+| ~15/8 | Qwen | Qwen 3.8 (open weight) | il coding gira su 16 GB di VRAM | 🎙️ ep67-68 |
+| agosto | MiniMax | MiniMax H3 | 33B omni: video 768p da 4 a 15 s con audio nativo; encoder Qwen3-VL-32B; licenza che esclude UE, USA, UK e Corea | ✅ model card (mese 📰) |
+| 24/8 | Qwen | Qwen3.8-Flash-Next | 125B totali, 6B attivi: anteprima dell'architettura di Qwen4 | 📰 + ✅ model card |
+| ~25/8 | Z.ai | GLM-5.3-Flash | 320B totali, 18B attivi; primo GLM-5 multimodale nativo; uscito in stealth come «ox-alpha» | 📰 ([model card](https://huggingface.co/zai-org/GLM-5.3-Flash) ✅) + 🎙️ ep69 |
+| 3/9 | OpenAI | GPT-6 Astra | contesto 1,05M; 10/50 $; FrontierMath Tier 4 al 97,6%; ARC-AGI-3 62,7% con l'harness standard, 99,9% con quello di OpenAI; «Welcome to the AGI era» | ✅ ARC Prize (Wikipedia lo data il 4/9) |
+| entro 4/9 | Anthropic | Fable 5.1 | citata come riferimento nel paper MIT sulla chirurgia dei pesi | ✅ implicita |
+| 8/9 | OpenAI | GPT Image 2.5 (Sunburst e Flare) | domina entrambe le classifiche di Arena | 📰 |
+| 22/9 | OpenAI | GPT-6 Sol e Luna | — | 📰 aggregatore |
+| ~26/9 | Anthropic | Claude Opus 5.5 | «Dovevano rallentare» | 🎙️ ep73 |
+| 29/9 | OpenAI | GPT-6.1 Sol | GPT-6.1 Astra resta trattenuto per sicurezza | 📰 Wikipedia |
+| 6/10 | Google | Nano Banana 2.1 | 0,0336 $/1K, la metà della 2; fino a 14 immagini di riferimento | ✅ changelog |
+| 13/10 | Google | Gemini 4 Argon (GA) | il primo Gemini 4 | 📰 aggregatore |
+| ~10/10 | Anthropic | Claude Haiku 5.5 | i token misurati di «Sign in with OpenAI» | 🎙️ ep75 |
+| ~10/10 | Mistral | Mistral Large | a primavera era uscito Voxtral TTS | 🎙️ ep75 (Voxtral: ep46) |
+| 15/10 | Meta | Muse Spark Open | il primo open weight non cinese di frontiera | 📰 fonti secondarie |
+| 27/10 | Google | Genie 4 | world model interattivo: circa un minuto di sessione, 240 token per frame, circa 0,10 $/s | 📰 annuncio + ✅ pagina |
+| fine ott / 10-11 | Google | Gemini 4 Carbon | «14 giorni da Argon» per l'ep78; un aggregatore dice 10/11: fonti in disaccordo | 🎙️ ep78 + 📰 |
+| 4/11 | OpenAI | GPT Image 2.6 | SVG e GIF; la GPT Image 2 è deprecata dal 10/11 | 📰 |
+| 4/11 | Moonshot | Kimi K3.1 Pro | 2,8T totali, 104B attivi | 📰 + ✅ model card |
+| entro 2/11 | Qwen | Qwen3.5-0.8B | il modello su cui il MIT fa la chirurgia dei pesi | ✅ paper MIT |
+| ~9/11 | Anthropic | Claude Fable 5.2 | 69,9% su FrontierSWE V2; prima sull'indice v5 | 📰 fonti secondarie |
+| 10/11 | MiniMax | H3-Image | 33,1B; circa 16 MP nativi in 6 step; stessa licenza con territori esclusi | 📰 |
+| 12/11 | Google | Gemini 4 Hydrogen | «due settimane esatte dal precedente», dice ep80 | 🎙️ ep80 + 📰 |
+| 17/11 | OpenAI | GPT-6.2 Astra | la versione trattenuta a settembre esce come 6.2 | 📰 aggregatore |
+| 18/11 | Google | Gemini 4 Neon | quarto Gemini 4 in cinque settimane | 📰 aggregatore |
+| 23/11 e 2/12 | Z.ai | GLM-5.4 | il primo «Loop Transformer» rivendicato da Z.ai (rinforzo ricorrente, riportato ma non confermato: da leggere con la riga Inkling 2 Mini del blocco 2); visione, circa 700 miliardi di parametri solo da leak; niente pesi aperti né benchmark al lancio; sul Coding Plan il 23/11, poi 1,40/4,40 $ al milione dal 2/12 | 📰 [riepilogo OrcaRouter](https://www.orcarouter.ai/blog/glm-5-4-release-what-we-know) + ⚙️ è il modello con cui gira questa sessione dal 20/12 |
+| 8/12 | Google | Nano Banana 3 | layer, SVG, SynthID e C2PA; 0,0336 / 0,113 / 0,340 $ a 1K / 4K / 8K | ✅ blog.google |
+| prima decade | MiniMax | MiniMax M4 | MoE 2,74T / 66B attivi, MSA2 sparse attention, esercitato su Huawei 950DT | 🎙️ scaletta del 10/12 |
+| n/d | Google | Gemini Omni 1.2-flash e i modelli voce (Live 1, Live Duplex 1, Gemini 3.8 Flash TTS) | omni-1.2 in catalogo AI Studio a dicembre; il TTS copre oltre 130 lingue | ✅ pagine (date n/d) |
+| n/d | Qwen | Qwen-Image-2.1 | miglior modello aperto su Arena, all'86% della frontiera; passato a licenza solo ricerca | ✅ Arena (data n/d) |
+| n/d | DeepSeek | DeepSeek-V4-Flash | la variante leggera della famiglia V4 | ✅ [model card](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash) (data n/d) |
+| n/d | xAI | Grok Imagine Image 2.0 | decimo su Arena text-to-image (1.318) al 16/12 | ✅ Arena (data n/d) |
+
+**Riferimenti alle fonti primarie lette (model card):**
+
+- Z.ai: [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) (320B/18B attivi, attenzione ibrida, MIT) · [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) («Scaling post-training is all we did») · [GLM-5.2](https://huggingface.co/zai-org/GLM-5.2) · GLM-5.4: nessuna model card al 20/12 (le pagine Z.ai rispondono 401), fonte il [riepilogo OrcaRouter](https://www.orcarouter.ai/blog/glm-5-4-release-what-we-know)
+- DeepSeek: [DeepSeek-V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash) · [DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) (671B totali, 37B attivi: il riferimento per la correzione MoE in Note di regia)
+
+**Due avvertenze per la lettura in puntata:**
+
+- Le date 📰 vengono per lo più da un aggregatore unico (local-ai-zone) incrociato con Wikipedia e la stampa: prima di citare una singola data a voce, controlla il blocco di riferimento.
+- La cadenza raccontata in ep. 78 («un modello frontiera ogni due settimane») regge sul conteggio di questa tabella: tra il 13 ottobre e il 18 novembre Google mette quattro Gemini 4; tra il 3 settembre e il 17 novembre OpenAI ne mette tre, più due modelli d'immagine.
 ---
 
 # Note di regia
