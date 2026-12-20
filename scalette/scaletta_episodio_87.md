@@ -526,7 +526,7 @@ Fonti: **W** = [Wikipedia, 2026 in artificial intelligence](https://en.wikipedia
 
 > I lab coperti: Anthropic, OpenAI, Google, xAI (Grok), Meta, Z.ai, Moonshot (Kimi), MiniMax, Qwen (Alibaba), Mistral e DeepSeek.
 > È la cronologia che risulta dalle fonti verificate per questa scaletta il 20 dicembre, non un registro ufficiale: le date non trovate sono segnate `n/d`, le fonti in disaccordo sono indicate, e i modelli senza un rilascio datato non sono inventati.
-> **Legenda:** ✅ fonte primaria letta durante la ricerca (blog, model card, paper) · 📰 fonte secondaria letta (Wikipedia, stampa, aggregatori) · 🎙️ data ricavata dal post dell'episodio nel repo (prima mano, ma non indipendente) · n/d non trovata.
+> **Legenda:** ✅ fonte primaria letta durante la ricerca (blog, model card, paper) · 📰 fonte secondaria letta (Wikipedia, stampa, aggregatori) · 🎙️ data ricavata dal post dell'episodio nel repo (prima mano, ma non indipendente) · ⚙️ dato di prima mano di questa sessione · n/d non trovata.
 > I dettagli e i link completi sono nei blocchi: architetture (blocco 2), immagini (6), video (7), voci (8).
 > **Fuori da questa lista ma citati nella scaletta:** Amazon Ergo (1/12), FLUX 3 Image Klein (15/10), Ideogram 4.6 e 4.6 Dev (19/11 e 1/12), Inkling e Inkling 2 Mini (luglio e 20/11), LTX-2.5 (11/8), Atlas di World Labs (8/12). Gli agenti come prodotti (Grok Bot 11/8, Muse 8/9, Dots 29/9, Gemini agent 8/10, Claude Duet 21/10) stanno nel blocco 3.
 
@@ -581,6 +581,7 @@ Fonti: **W** = [Wikipedia, 2026 in artificial intelligence](https://en.wikipedia
 | 12/11 | Google | Gemini 4 Hydrogen | «due settimane esatte dal precedente», dice ep80 | 🎙️ ep80 + 📰 |
 | 17/11 | OpenAI | GPT-6.2 Astra | la versione trattenuta a settembre esce come 6.2 | 📰 aggregatore |
 | 18/11 | Google | Gemini 4 Neon | quarto Gemini 4 in cinque settimane | 📰 aggregatore |
+| 23/11 e 2/12 | Z.ai | GLM-5.4 | il primo «Loop Transformer» rivendicato da Z.ai (rinforzo ricorrente, riportato ma non confermato: da leggere con la riga Inkling 2 Mini del blocco 2); visione, circa 700 miliardi di parametri solo da leak; niente pesi aperti né benchmark al lancio; sul Coding Plan il 23/11, poi 1,40/4,40 $ al milione dal 2/12 | 📰 [riepilogo OrcaRouter](https://www.orcarouter.ai/blog/glm-5-4-release-what-we-know) + ⚙️ è il modello con cui gira questa sessione dal 20/12 |
 | 8/12 | Google | Nano Banana 3 | layer, SVG, SynthID e C2PA; 0,0336 / 0,113 / 0,340 $ a 1K / 4K / 8K | ✅ blog.google |
 | prima decade | MiniMax | MiniMax M4 | MoE 2,74T / 66B attivi, MSA2 sparse attention, esercitato su Huawei 950DT | 🎙️ scaletta del 10/12 |
 | n/d | Google | Gemini Omni 1.2-flash e i modelli voce (Live 1, Live Duplex 1, Gemini 3.8 Flash TTS) | omni-1.2 in catalogo AI Studio a dicembre; il TTS copre oltre 130 lingue | ✅ pagine (date n/d) |
@@ -590,7 +591,7 @@ Fonti: **W** = [Wikipedia, 2026 in artificial intelligence](https://en.wikipedia
 
 **Riferimenti alle fonti primarie lette (model card):**
 
-- Z.ai: [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) (320B/18B attivi, attenzione ibrida, MIT) · [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) («Scaling post-training is all we did») · [GLM-5.2](https://huggingface.co/zai-org/GLM-5.2)
+- Z.ai: [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) (320B/18B attivi, attenzione ibrida, MIT) · [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) («Scaling post-training is all we did») · [GLM-5.2](https://huggingface.co/zai-org/GLM-5.2) · GLM-5.4: nessuna model card al 20/12 (le pagine Z.ai rispondono 401), fonte il [riepilogo OrcaRouter](https://www.orcarouter.ai/blog/glm-5-4-release-what-we-know)
 - DeepSeek: [DeepSeek-V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash) · [DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) (671B totali, 37B attivi: il riferimento per la correzione MoE in Note di regia)
 
 **Due avvertenze per la lettura in puntata:**
