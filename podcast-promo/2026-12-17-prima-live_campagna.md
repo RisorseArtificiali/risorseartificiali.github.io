@@ -156,7 +156,7 @@ commenti: i primi 60-90 minuti decidono la reach.
 | Ven 11 dic   | entro sera| Ops             | Evento LinkedIn + YT "Live in arrivo" | Cover 16:9           |
 | Ven 11 dic   | 19:00     | YT Community    | Annuncio breve (P2)              | Hero 1:1                  |
 | Sab 12 dic   | 18:00     | YT Community    | Sondaggio (P3)                   | nessuno                   |
-| Dom 13 dic   | 19:00     | YT Community    | Porta 3 (P4)                     | Countdown "MANCANO 4"     |
+| Dom 13 dic   | 19:00     | LinkedIn + YT Community | Porta 3 (P4)              | Countdown "MANCANO 4"     |
 | Lun 14 dic   | 8:30      | LinkedIn        | Porta 4 + raccolta domande (P5)  | Countdown "MANCANO 3"     |
 | Lun 14 dic   | 19:00     | YT Community    | Porta 4 breve (P6)               | Countdown "MANCANO 3"     |
 | Mar 15 dic   | 8:30      | LinkedIn        | Porta 5 (P7)                     | Countdown "MANCANO 2"     |
@@ -212,13 +212,17 @@ Se in chat arrivano tre domande e il tempo basta per due, chi la deve cedere?
 
 Opzioni sondaggio: `Stefano` / `Paolo` / `Alessio` / `Nessuno: raddoppiamo la live`
 
-### P4 - YT Community porta 3 (dom 13, 19:00)
+### P4 - Porta 3 (dom 13, 19:00, LinkedIn + YT Community)
 
 ```
-Porta 3. Dietro: due ore di diretta senza rete di sicurezza.
+Porta 3. Dietro: la prima volta che non possiamo correggere niente.
 
-Giovedì 17 dicembre alle 21:00, puntata dal vivo: se ci blocciamo, lo vedete.
-[link live in arrivo]
+84 puntate, e in tutte il montaggio ha sistemato i nostri errori. Giovedì 17 dicembre alle 21:00 il montaggio non esiste: puntata dal vivo su YouTube e LinkedIn, e quello che succede resta nell'episodio.
+
+Le domande della chat diventano la puntata: il contenuto lo scrivete voi.
+
+LinkedIn: iscrivetevi all'evento e lasciate una domanda nei commenti, che poi ve la facciamo: [link evento]
+YouTube: attivate il promemoria: [link live in arrivo]
 ```
 
 ### P5 - LinkedIn porta 4 + raccolta domande (lun 14, 8:30)
@@ -228,7 +232,7 @@ Porta 4. Dietro: le vostre domande.
 
 Giovedì 17 dicembre alle 21:00 registriamo la puntata davanti a voi, per la prima volta. Niente ritagli in post-produzione: se facciamo una figura, resta.
 
-Lasciate nei commenti la domanda che volete vedere risposta in diretta. La scegliamo da lì.
+Lasciate nei commenti la domanda che volete vedere risposta in diretta: la scegliamo da lì. E il "partecipo" all'evento vi porta il promemoria in agenda.
 [link evento]
 ```
 
@@ -237,7 +241,7 @@ Lasciate nei commenti la domanda che volete vedere risposta in diretta. La scegl
 ```
 Porta 4 del calendario: le vostre domande.
 
-Giovedì 17 dicembre ore 21:00, puntata dal vivo senza montaggio. Lasciate le domande nei commenti qui, giovedì le leggiamo in diretta.
+Giovedì 17 dicembre ore 21:00, puntata dal vivo senza montaggio. Lasciate le domande nei commenti qui, giovedì le leggiamo in diretta. E attivate il promemoria.
 [link live in arrivo]
 ```
 
@@ -248,14 +252,14 @@ Porta 5. Dietro: la chat.
 
 Un podcast si ascolta. Una diretta si subisce: tre conduttori, nessun montaggio, e le domande arrivano più veloci di quanto rispondiamo.
 
-Giovedì 17 dicembre, ore 21:00, su YouTube e LinkedIn.
+Mettete alla prova la chat di giovedì 17 dicembre, ore 21:00: lasciate nei commenti la domanda più difficile che avete, e partecipate all'evento per avere il promemoria.
 [link evento]
 ```
 
 ### P8 - YT Community porta 5 breve (mar 15, 19:00)
 
 ```
-La porta di oggi nasconde un problema: giovedì alle 21:00 rispondiamo in diretta più veloci di quanto scrivete voi. Verifichiamo?
+La porta di oggi nasconde un problema: giovedì alle 21:00 rispondiamo in diretta più veloci di quanto scrivete voi. Verifichiamo? Attivate il promemoria.
 [link live in arrivo]
 ```
 
@@ -266,14 +270,14 @@ Domani alle 21:00 si apre l'ultima porta.
 
 La prossima puntata la registreremo con voi: le domande della chat entrano nell'episodio e chi c'è lo sente prima di tutti gli altri.
 
-Ultima chance per lasciare le vostre domande nei commenti.
+Ultima chance per lasciare le vostre domande nei commenti. E se non avete ancora premiato "partecipo", fatelo ora: LinkedIn vi ricorda l'orario al posto nostro.
 [link evento]
 ```
 
 ### P10 - YT Community "domani" (mer 16, 19:00)
 
 ```
-Domani, giovedì 17 dicembre alle 21:00: prima diretta della storia del podcast. Domande in chat, zero montaggio. Ci siete?
+Domani, giovedì 17 dicembre alle 21:00: prima diretta della storia del podcast. Domande in chat, zero montaggio. Se non l'avete ancora fatto, attivate ora il promemoria.
 [link live in arrivo]
 ```
 
@@ -282,7 +286,7 @@ Domani, giovedì 17 dicembre alle 21:00: prima diretta della storia del podcast.
 ```
 Oggi si apre l'ultima porta.
 
-Alle 21:00 siamo in diretta su YouTube e LinkedIn: puntata dal vivo, le vostre domande, nessuna scappatoia in montaggio.
+Alle 21:00 siamo in diretta su YouTube e LinkedIn: puntata dal vivo, le vostre domande, nessuna scappatoia in montaggio. Entrate con qualche minuto di anticipo e lasciate la prima domanda in chat.
 [link]
 ```
 
@@ -291,7 +295,7 @@ Alle 21:00 siamo in diretta su YouTube e LinkedIn: puntata dal vivo, le vostre d
 ```
 Manca un'ora. Alle 21:00 andiamo in diretta, la prima volta davvero:
 [link]
-La chat è già aperta. Le domande pure.
+La chat è già aperta: entrate ora, che la puntata la fate voi.
 ```
 
 ### P13 - Chiusura (ven 18, 9:00, LinkedIn)
@@ -302,6 +306,7 @@ Porta 7 aperta.
 Grazie a chi è stato con noi nella prima diretta: la puntata esce come episodio con tutto quello che è successo, errori inclusi.
 
 Replay qui: [link replay]
+E se volete una seconda diretta, ditecelo nei commenti: leggiamo tutto.
 ```
 
 ---
